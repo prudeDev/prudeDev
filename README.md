@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:0f172a,100:0e7490&text=DAVID%20PRUDENCIO&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Software%20Developer&descAlignY=58&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=Hola%2C+soy+David+Prudencio+%F0%9F%91%8B;Desarrollador+Full+Stack;React+%7C+Next.js+%7C+Node.js+%7C+PHP;Construyendo+soluciones+web+de+extremo+a+extremo" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=Hola%2C+soy+David+Prudencio+%F0%9F%91%8B;Desarrollador+Full+Stack;React+%7C+Next.js+%7C+Node.js+%7C+PHP" alt="Typing SVG" />
 
 <br/>
 
